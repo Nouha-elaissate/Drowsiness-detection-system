@@ -1,0 +1,13 @@
+# Virtual Environments
+# These folders contain installed libraries and should not be tracked by Git.
+env_mp/
+.venv/
+
+# Python compiled files
+# These are generated automatically by Python and can be recreated.
+__pycache__/
+*.pyc
+
+# Editor configuration files
+# These files are specific to a user's development environment.
+.vscode/

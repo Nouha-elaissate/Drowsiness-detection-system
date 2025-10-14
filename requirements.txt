@@ -1,0 +1,10 @@
+# Main dependencies for the drowsiness detection project
+opencv-python
+mediapipe
+
+# Hardware-specific dependencies (Raspberry Pi)
+picamera2
+gpiozero
+
+# Database dependency
+psycopg2-binary
