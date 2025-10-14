@@ -11,9 +11,9 @@ from gpiozero import TonalBuzzer
 
 # ------------------- Constantes et Identifiants -------------------
 # Identifiants de connexion à la base de données
-DB_HOST = "serveur-somnolence-n2025.postgres.database.azure.com"
-DB_USER = "nouha_admin"
-DB_PASSWORD = "Blue021020."
+DB_HOST = "YOUR_SERVER.postgres.database.azure.com"
+DB_USER = "YOUR_ADMIN"
+DB_PASSWORD = "YOUR_PASSWRD"
 DB_NAME = "postgres"
 DB_PORT = "5432"
 DB_SSL_MODE = "require"

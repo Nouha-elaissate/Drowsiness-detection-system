@@ -50,10 +50,9 @@ pip install -r requirements.txt
 
 ##  Usage
 
-Before running the script, you must configure your Azure database connection credentials in the constants defined at the top of the `main.py` file.
+**IMPORTANT:** Before running the script, you must configure your database connection credentials in the constants section at the top of the `main.py` file. Replace the placeholder values (`VOTRE_SERVEUR`, etc.) with your own.
 
-To start the monitoring system, run the following command from the terminal:
+To start the monitoring system, run the following command:
 ```bash
 python main.py
-```
 The camera's video feed will be displayed on the screen. Press the `q` key to stop the program cleanly.
